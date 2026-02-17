@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medical Suvidha | Nurse At Home</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{background:#eef7ff;}
+
+/* NAVBAR */
+nav{
+background:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+box-shadow:0 2px 10px #ccc;
+}
+nav h2{color:#0077b6;}
+nav div{font-size:14px;}
+
+/* SLIDER */
+.slider{
+position:relative;
+height:400px;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+opacity:0;
+transition:1s;
+}
+
+.slide img{
+width:100%;
+height:400px;
+object-fit:cover;
+filter:brightness(60%);
+}
+
+.slide.active{
+opacity:1;
+}
+
+.slide-text{
+position:absolute;
+top:50%;
+left:50px;
+transform:translateY(-50%);
+color:white;
+max-width:400px;
+}
+
+.slide-text h2{
+font-size:35px;
+margin-bottom:10px;
+}
+
+.slide-text p{
+margin-bottom:15px;
+}
+
+.slide-text a{
+background:#ff006e;
+color:white;
+padding:10px 20px;
+text-decoration:none;
+border-radius:5px;
+}
+
+/* SERVICES */
+.services{
+padding:60px 40px;
+background:#f1f9ff;
+text-align:center;
+}
+
+.title{
+font-size:30px;
+margin-bottom:40px;
+color:#0077b6;
+}
+
+.service-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:0 20px;
+}
+
+.service-card{
+background:white;
+padding:30px 20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.service-card img{
+width:70px;
+margin-bottom:15px;
+}
+
+.service-card h3{
+margin-bottom:10px;
+color:#023e8a;
+}
+
+.service-card p{
+font-size:14px;
+color:#555;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* CONTACT */
+.contact{
+background:white;
+padding:40px;
+text-align:center;
+}
+
+.contact input,
+.contact textarea{
+width:70%;
+padding:12px;
+margin:10px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+.contact button{
+background:#0077b6;
+color:white;
+border:none;
+padding:12px 30px;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* FLOAT ICONS */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+color:white;
+padding:18px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 5px 10px #888;
+}
+
+.call{
+position:fixed;
+bottom:90px;
+right:20px;
+background:#ff006e;
+color:white;
+padding:18px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 5px 10px #888;
+}
+
+/* FOOTER */
+footer{
+background:#0077b6;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Medical Suvidha</h2>
+<div>
+<b>Founder:</b> Varsha Bandawane <br>
+<b>Co-Founder:</b> Deva Borhade
+</div>
+</nav>
+
+<!-- SLIDER -->
+<div class="slider">
+
+<div class="slide active">
+<img src="https://images.unsplash.com/photo-1588776814546-ec7e1d5b3f15">
+<div class="slide-text">
+<h2>24x7 Patient Care at Home</h2>
+<p>Professional Nurse Support for Bedridden Patients</p>
+<a href="#contact">Book Now</a>
+</div>
+</div>
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309">
+<div class="slide-text">
+<h2>Elderly Care Service</h2>
+<p>Special Care for Senior Citizens at Home</p>
+<a href="#contact">Book Now</a>
+</div>
+</div>
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289">
+<div class="slide-text">
+<h2>Post Surgery Care</h2>
+<p>Recovery Monitoring by Trained Nurses</p>
+<a href="#contact">Book Now</a>
+</div>
+</div>
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+<div class="slide-text">
+<h2>Injection & IV Drip</h2>
+<p>Certified Nurse at Your Doorstep</p>
+<a href="#contact">Book Now</a>
+</div>
+</div>
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef">
+<div class="slide-text">
+<h2>BP & Sugar Check</h2>
+<p>Regular Health Monitoring Service</p>
+<a href="#contact">Book Now</a>
+</div>
+</div>
+
+</div>
+
+<!-- SERVICES -->
+<section class="services">
+<h2 class="title">Our Nursing Services</h2>
+
+<div class="service-container">
+
+<div class="service-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png">
+<h3>Patient Care</h3>
+<p>Complete Bedridden Patient Care at Home</p>
+</div>
+
+<div class="service-card">
+<img src="https://cdn-icons-png.flaticon.com/512/4320/4320371.png">
+<h3>Injection Service</h3>
+<p>Certified Nurse for Injection at Home</p>
+</div>
+
+<div class="service-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png">
+<h3>Elderly Care</h3>
+<p>Special Support for Senior Citizens</p>
+</div>
+
+<div class="service-card">
+<img src="https://cdn-icons-png.flaticon.com/512/4341/4341139.png">
+<h3>Post Surgery Care</h3>
+<p>Recovery Monitoring by Nurses</p>
+</div>
+
+<div class="service-card">
+<img src="https://cdn-icons-png.flaticon.com/512/3063/3063178.png">
+<h3>BP / Sugar Check</h3>
+<p>Regular Health Monitoring</p>
+</div>
+
+<div class="service-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2966/2966480.png">
+<h3>IV Drip Service</h3>
+<p>IV Therapy at Home</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<h2>Book Nurse Now</h2>
+
+<form onsubmit="sendToWhatsapp(); return false;">
+<input type="text" id="name" placeholder="Enter Name" required><br>
+<input type="text" id="mobile" placeholder="Enter Mobile" required><br>
+<textarea id="service" placeholder="Service Required"></textarea><br>
+<button type="submit">Send Request</button>
+</form>
+
+<p><b>Call:</b> 8888734819 / 9112407590</p>
+
+</section>
+
+<footer>
+<p>© 2026 Medical Suvidha</p>
+</footer>
+
+<a class="call" href="tel:8888734819">📞</a>
+<a class="whatsapp" href="https://wa.me/918888734819" target="_blank">💬</a>
+
+<script>
+let slides=document.querySelectorAll('.slide');
+let index=0;
+function showSlide(){
+slides.forEach(s=>s.classList.remove('active'));
+index++;
+if(index>=slides.length){index=0;}
+slides[index].classList.add('active');
+}
+setInterval(showSlide,3000);
+
+function sendToWhatsapp(){
+let name=document.getElementById("name").value;
+let mobile=document.getElementById("mobile").value;
+let service=document.getElementById("service").value;
+let msg="Nurse Booking Request:%0A Name: "+name+"%0A Mobile: "+mobile+"%0A Service: "+service;
+window.open("https://wa.me/918888734819?text="+msg,"_blank");
+}
+</script>
+
+</body>
+</html>
